@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./scripts/detect-ia.sh",
+        "windows": "powershell -ExecutionPolicy Bypass -File scripts\\detect-ia.ps1",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./scripts/on-wireframes-complete.sh",
+        "windows": "powershell -ExecutionPolicy Bypass -File scripts\\on-wireframes-complete.ps1",
+        "timeout": 10
+      }
+    ]
+  }
+}
