@@ -1,71 +1,63 @@
+<div align="center">
+
+<img src="https://img.shields.io/badge/VS%20Code%20Copilot%20Agent-Wireframe%20Designer-A177FE?style=for-the-badge&logo=github-copilot&logoColor=white" />
+
 # copilot-wireframe
 
-> **Part of [sdd-vscode-agents](https://github.com/SufficientDaikon/sdd-vscode-agents)** — install the full collection for the complete SDD pipeline + UI/UX lifecycle.
+*Creates low-fidelity HTML/CSS wireframes for every screen in your application.*
 
-A VS Code Copilot agent plugin that creates low-fidelity HTML/CSS wireframes for every screen in the information architecture.
+[![Part of SDD Agent Suite](https://img.shields.io/badge/Part%20of-SDD%20Agent%20Suite-A177FE?style=flat-square)](https://github.com/SufficientDaikon/sdd-vscode-agents)
 
-## What it does
+</div>
 
-The **wireframe** agent produces wireframes:
-- Creates grayscale, layout-focused HTML/CSS wireframes
-- Covers every screen in the information architecture sitemap
-- Includes responsive annotations for mobile/tablet/desktop
-- Uses a consistent grid system and spacing
-- Adds placeholder content with realistic proportions
-- Creates an index.html navigation page linking all wireframes
+---
 
-## Hooks included
+## What It Does
 
-| Hook | Event | What it does |
-|------|-------|-------------|
-| **IA detection** | `SessionStart` | Auto-detects information-architecture.md for wireframe planning |
-| **Wireframe completion** | `Stop` | Checks for wireframes/ directory and suggests next step (UX design or design review) |
+The **Wireframe** agent creates low-fidelity HTML/CSS wireframes for every screen defined in your information architecture. These grayscale, layout-focused wireframes establish the structural foundation before visual design begins.
 
-## Install
+Each wireframe focuses on content hierarchy, layout composition, and responsive behavior — deliberately stripped of color, imagery, and detailed styling to keep the conversation focused on structure and function.
 
-### Via Copilot CLI
-```bash
-copilot plugin install SufficientDaikon/copilot-wireframe
-```
+The wireframes include responsive annotations showing how layouts adapt across breakpoints, making them ideal for stakeholder review and early usability validation before investing in high-fidelity visual design.
 
-### Via VS Code settings
+## Features
 
-Clone the repo and add to your `settings.json`:
-```json
-"chat.plugins.paths": {
-    "/path/to/copilot-wireframe": true
-}
-```
+- ✅ Grayscale HTML/CSS wireframes for all screens
+- ✅ Content hierarchy and layout composition
+- ✅ Responsive annotations for multiple breakpoints
+- ✅ Stakeholder-ready presentation format
 
-### Via local path
-```bash
-git clone https://github.com/SufficientDaikon/copilot-wireframe.git
-copilot plugin install ./copilot-wireframe
-```
+## Installation
+
+1. Install the [SDD VS Code Agents](https://github.com/SufficientDaikon/sdd-vscode-agents) extension
+2. Open VS Code Copilot Chat
+3. Use `@wireframe` to invoke this agent
 
 ## Usage
 
-Switch to the **wireframe** agent in VS Code chat, then:
 ```
-Create wireframes for all screens in the information architecture
-```
-**Expected output**: A wireframes/ directory with HTML/CSS wireframes for every screen plus an index.html overview.
-
-## Pipeline position
-
-```
-info-arch -> **wireframe** -> ux-design
+@wireframe Create wireframes for the dashboard screens from the IA document
 ```
 
-## Full collection
+## Part of the SDD Agent Suite
 
-This agent works best as part of the full SDD + UI/UX pipeline. Install all 13 agents:
+This agent is one of 13 specialized Copilot Chat participants in the [SDD VS Code Agents](https://github.com/SufficientDaikon/sdd-vscode-agents) ecosystem.
 
-```bash
-copilot plugin install SufficientDaikon/sdd-vscode-agents
-```
-
-See the [full collection](https://github.com/SufficientDaikon/sdd-vscode-agents) for documentation and the complete agent list.
+| Agent | Role |
+|---|---|
+| **spec-writer** | Specification Architect |
+| **implementer** | Implementation Engineer |
+| **reviewer** | Compliance Reviewer |
+| **packager** | Package Engineer |
+| **ui-lifecycle-master** | UI Lifecycle Orchestrator |
+| **ux-research** | UX Researcher |
+| **info-arch** | Information Architect |
+| **wireframe** | Wireframe Designer |
+| **ui-design** | Visual Designer |
+| **ux-design** | UX Designer |
+| **frontend-impl** | Frontend Engineer |
+| **design-reviewer** | Design Reviewer |
+| **ux-testing** | UX Tester |
 
 ## License
 
